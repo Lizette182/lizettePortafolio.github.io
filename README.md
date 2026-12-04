@@ -11,6 +11,10 @@ Soy una entusiasta del aprendizaje continuo especialmente en el ámbito del aná
 ## DASHBOARDS 
 <img width="702" height="471" alt="Captura de pantalla 2026-01-12 171940" src="https://github.com/user-attachments/assets/62f772d1-d7a3-4e08-8516-9b8a356d27c0" />
 
+## LINK A DASHBOARD TABLEAU
+
+https://public.tableau.com/views/DashTripleten/Dashboard1?:language=es-ES&:sid=&:redirect=auth&:display_count=n&:origin=viz_share_link
+
 ## CONTACTO 👩🏻
 
 www.linkedin.com/in/lizette-ximena-gil-gonzalez
